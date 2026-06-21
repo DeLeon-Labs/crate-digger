@@ -1,0 +1,10 @@
+{
+  "id": "crate-digger",
+  "name": "Crate Digger",
+  "version": "0.1.14",
+  "minAppVersion": "1.5.0",
+  "description": "A creative writing workspace for mining, shuffling, and rearranging fragments into drafts.",
+  "author": "Jonathan DeLeon",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,16 @@
+{
+  "crateMode": "file",
+  "cratePath": "Fragments.md",
+  "remixesFolder": "Remixes",
+  "didSetup": true,
+  "splitMode": "stanzas",
+  "stripHeaders": true,
+  "stripLinks": true,
+  "ignoreDates": true,
+  "footnoteMode": "hover",
+  "ignoreRegex": "",
+  "cardStyle": "clean",
+  "boardColor": "",
+  "cardColor": "",
+  "noteDensity": 1.35
+}

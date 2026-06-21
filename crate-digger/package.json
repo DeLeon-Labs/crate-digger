@@ -1,0 +1,26 @@
+{
+  "name": "crate-digger",
+  "version": "0.1.14",
+  "description": "A creative writing workspace for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "creative-writing",
+    "songwriting",
+    "poetry",
+    "fragments"
+  ],
+  "author": "Jonathan DeLeon",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.2",
+    "obsidian": "latest",
+    "typescript": "^5.4.3"
+  }
+}
